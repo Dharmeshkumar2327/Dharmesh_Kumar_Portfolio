@@ -860,14 +860,15 @@ print("Cluster Distribution:\n", df['Cluster'].value_counts())`
   },
   'deep-learning-churn': {
     title: 'Deep Learning Customer Churn Intelligence',
-    subtitle: 'PyTorch & NumPy • Entity Embedding Tabular ResNet',
-    tags: ['PyTorch', 'Python', 'Deep Learning', 'Tableau', 'Ensemble ML'],
+    subtitle: 'Snowflake • SQL • PyTorch & NumPy • Entity Embedding Tabular ResNet • Tableau',
+    tags: ['Snowflake', 'SQL', 'PyTorch', 'Python', 'Deep Learning', 'Tableau', 'Ensemble ML'],
     problem: 'Enterprise subscription platform experienced escalating customer churn without granular visibility into non-linear behavioral predictors.',
     approach: [
+      'Loaded and modelled customer data in Snowflake and wrote Snowflake SQL (joins, CTEs, window functions) to build the churn feature dataset.',
       'Built custom entity-embedding Tabular ResNet architecture from scratch in NumPy and PyTorch.',
       'Conducted 30-trial hyperparameter tuning and assembled a 5-model ensemble with calibrated probability outputs (0.753 PR-AUC).',
       'Extracted individualized feature attribution explaining exact churn risk factors per subscriber.',
-      'Constructed a Tableau dashboard linked with a campaign ROI simulator to evaluate retention incentives.'
+      'Constructed a Tableau dashboard linked with a campaign ROI simulator to evaluate retention incentives for senior stakeholders.'
     ],
     impact: 'Achieved 0.753 PR-AUC calibration, powering automated retention workflows and protecting significant customer lifetime value.',
     codeSnippet: `# PyTorch Tabular ResNet Residual Block Snippet
